@@ -1,0 +1,18 @@
+# Trained model: too big for GitHub, stored on Hugging Face instead
+*.keras
+*.h5
+
+# Downloaded / generated data
+stanford_dogs/
+data/
+export/
+*.zip
+*.tar
+
+# Python / editor clutter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vscode/
+.DS_Store
+Thumbs.db
